@@ -100,9 +100,9 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 - **Nombre y apellidos:** Ambra Margarita Mifumu Asumu Nzang 
 - **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
+- **Grupo:** 
 - **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
+- **Rol o tarea principal:** Técnico
 - **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
 - **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
 
